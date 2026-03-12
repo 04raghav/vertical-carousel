@@ -1,13 +1,8 @@
 # VerticalCarousel
 
-### Auto-Scroll
-![Vertical Carousel Demo](https://raw.githubusercontent.com/04raghav/vertical-carousel/master/demo/demo_vid1.gif)
-
-### Stacked Elements
-![Vertical Carousel Demo](https://raw.githubusercontent.com/04raghav/vertical-carousel/master/demo/demo_vid2.gif)
-
-
-
+| Auto-Scroll                                                                                                 | Stacked Elements                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| ![Auto-Scroll Demo](https://raw.githubusercontent.com/04raghav/vertical-carousel/master/demo/demo_vid1.gif) | ![Stacked Elements Demo](https://raw.githubusercontent.com/04raghav/vertical-carousel/master/demo/demo_vid2.gif) |
 
 A customizable, high-performance vertical carousel widget for Flutter.
 
