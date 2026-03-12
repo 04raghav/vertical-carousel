@@ -1,10 +1,11 @@
 # VerticalCarousel
 
 ### Auto-Scroll
-![Vertical Carousel Demo](demo/demo_vid1.gif)
+![Vertical Carousel Demo](https://raw.githubusercontent.com/04raghav/vertical-carousel/master/demo/demo_vid1.gif)
 
 ### Stacked Elements
-![Vertical Carousel Demo](demo/demo_vid2.gif)
+![Vertical Carousel Demo](https://raw.githubusercontent.com/04raghav/vertical-carousel/master/demo/demo_vid2.gif)
+
 
 
 
